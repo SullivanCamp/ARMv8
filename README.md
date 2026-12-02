@@ -2,6 +2,8 @@
 
 A Verilog implementation of a single-cycle processor for a subset of ARMv8 instructions. The datapath connects a 64-bit ALU and register file to instruction and data memories, immediate extension, and next-PC logic. The decoder includes register arithmetic and logic, immediate add and subtract, load and store, unconditional branch, compare-and-branch-on-zero, and MOVZ.
 
+I built this project across several labs for ECEN 350 at Texas A&M University.
+
 ## Source files
 
 | Files | Role |
